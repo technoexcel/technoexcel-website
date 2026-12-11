@@ -1,6 +1,6 @@
 export default function QrAttendanceArticle() {
   return (
-    <>
+    <div style={{ overflowWrap: "anywhere" }}>
       <figure style={{margin: "0 0 44px"}}><img src="/images/blog/qr-code-attendance-system-using-python.png" alt="Student QR codes are scanned by webcam, recorded in a database and exported to CSV" width={1672} height={941} style={{display: "block", width: "100%", height: "auto", borderRadius: 18}} /></figure>
       <p>In this project, you will build a QR code attendance system using Python. It will generate a unique QR code for each student, scan the code through a webcam, save attendance in an SQLite database and export records into a CSV file.</p>
       <p>We will use Python, the qrcode library, OpenCV and SQLite to build a basic classroom attendance system. By the end, you will have a working project that can generate student QR codes, record attendance and prevent duplicate entries on the same day.</p>
@@ -241,6 +241,6 @@ export default function QrAttendanceArticle() {
       <p>You also learned how Python libraries, databases and computer vision can work together to automate a manual process.</p>
       <p>Once the basic version is working, you can extend it with a web dashboard, session-based QR codes and attendance analytics.</p>
       <p>Want to build more practical Python and data analytics projects? Explore the hands-on learning programmes at TechnoExcel to strengthen your programming and analytical skills.</p>
-    </>
+    </div>
   );
 }
